@@ -62,7 +62,7 @@ Kysymykseen "mitä dokumentteja sinulla on käytössäsi?" Agentti vastasi kutsu
 
 | # | Kysymys | Käyttikö agentti työkalua? | Löytyikö oikea dokumentti? | Oliko vastaus oikein? | Huomio |
 |---|---|---|---|---|---|
-| 1 | | kyllä / ei | kyllä / ei | oikein / osittain / väärin | |
+| 1 | Kuinka kauan pelin saa pitää lainassa kotona? | kyllä  | kyllä | oikein | |
 | 2 | | | | | |
 | 3 | | | | | |
 | 4 | | | | | |
