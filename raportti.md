@@ -13,7 +13,7 @@ Esimerkki tiedostot tallennettiin Chromaan. haku "Milloin sauna on auki" palautt
 
 ## Vaihe 2: omat dokumentit
 
-Aihe ja miksi valitsin sen:
+Aihe ja miksi valitsin sen: Aiheena on lautapeliklubi. Valitsin sen, koska aiheeseen saa tehtyä hyviä dokumentteja jotka kaikki liittyvät samaan aiheeseen.
 
 ![Kuva 2](kuvat/image.png)
 
