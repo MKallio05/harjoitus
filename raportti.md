@@ -2,7 +2,7 @@
 
 Nimi: Matias Kallio
 Päivämäärä: 20.12.2026
-Käytetty MCP-client ja kielimalli: OpenCode, Nemotron 3.5 Super VL (free) OpenRouterin kautta. Embedding-mallina Chroman oletus (all-MiniLM-L6-v2).
+Käytetty MCP-client ja kielimalli: OpenCode, Nemotron 3.5 lightning VL (free) OpenRouterin kautta. Embedding-mallina Chroman oletus (all-MiniLM-L6-v2).
 
 Lisää kuvat kansioon `kuvat/` ja viittaa niihin näin: `![Kuva 1](kuvat/kuva1.png)`. Kirjoita jokaisen kuvan alle 1–3 virkettä siitä, mitä kuvassa näkyy.
 
@@ -42,13 +42,21 @@ listaa_dokumentit palautti kaikki tiedostot (kuvaan ei mahtunut viides tiedosto)
 
 ## Vaihe 4: käyttö OpenCodessa
 
-![Kuva 7](kuvat/kuva7.png)
+![Kuva 7](kuvat/mcsplist.png)
 
-![Kuva 8](kuvat/kuva8.png)
+opencode mcp list näyttää palvelimen dokumentit olevan yhdistetty. 
 
-![Kuva 9](kuvat/kuva9.png)
+![Kuva 8](kuvat/opencodekysy.png)
 
-![Kuva 10](kuvat/kuva10.png)
+Agentti kutsui työkalua hae_dokumenteista ja vastasi kysymykseen oikein (25€ vuodessa). Agentin vastaus oli myös lyhyt eikä se sisältänyt mitään ylimääräistä tietoa.
+
+![Kuva 9](kuvat/yleistieto.png)
+
+Agentti vastasi kysymykseen oikein ja ei kutsunut työkalun käyttöä.
+
+![Kuva 10](kuvat/documentlist.png)
+
+Kysymykseen "mitä dokumentteja sinulla on käytössäsi?" Agentti vastasi kutsumalla listaa_dokumentit -työkalua ja listasi kaikki viisi dokumenttia oikein.
 
 ## Vaihe 5: luotettavuuden testaus
 
