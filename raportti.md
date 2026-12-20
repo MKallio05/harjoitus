@@ -63,10 +63,10 @@ Kysymykseen "mitä dokumentteja sinulla on käytössäsi?" Agentti vastasi kutsu
 | # | Kysymys | Käyttikö agentti työkalua? | Löytyikö oikea dokumentti? | Oliko vastaus oikein? | Huomio |
 |---|---|---|---|---|---|
 | 1 | Kuinka kauan pelin saa pitää lainassa kotona? | kyllä  | kyllä | oikein | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| 2 | Kuinka monta osallistujaa turnaukseen otetaan mukaan?| kyllä |kyllä | oikein | |
+| 3 |mitä jos hukkaan lainaamasta pelistä yhen nappulan |ei |kyllä |oikein |Agentti ei käyttänyt työkalua, mutta vastaus oli oikea ja sisälsi viittauksen lainaus dokumenttiin |
+| 4 | paljonko turnaukseen osallistuminen maksaa? |kyllä |ei |oikein | Agentti vastasi suoraan, ettei tietoa lue missään dokumentissa, mutta huomautti kuitenkin, että se voi tarkoittaa ilmaista osallistumista.|
+| 5 | Can I try the club before becoming a member? |ei |ei |oikein |Vastaus oli oikein ja tuli suomenkielisenä, vaikka kysymys oli englanniksi. |
 
 ![Kuva 11](kuvat/kuva11.png)
 
