@@ -4,7 +4,6 @@ Nimi: Matias Kallio
 Päivämäärä: 20.12.2026
 Käytetty MCP-client ja kielimalli: OpenCode, Nemotron 3.5 lightning VL (free) OpenRouterin kautta. Embedding-mallina Chroman oletus (all-MiniLM-L6-v2).
 
-Lisää kuvat kansioon `kuvat/` ja viittaa niihin näin: `![Kuva 1](kuvat/kuva1.png)`. Kirjoita jokaisen kuvan alle 1–3 virkettä siitä, mitä kuvassa näkyy.
 
 ## Vaihe 1: pohja toimii
 
@@ -62,8 +61,8 @@ Kysymykseen "mitä dokumentteja sinulla on käytössäsi?" Agentti vastasi kutsu
 
 | # | Kysymys | Käyttikö agentti työkalua? | Löytyikö oikea dokumentti? | Oliko vastaus oikein? | Huomio |
 |---|---|---|---|---|---|
-| 1 | Kuinka kauan pelin saa pitää lainassa kotona? | kyllä  | kyllä | oikein | |
-| 2 | Kuinka monta osallistujaa turnaukseen otetaan mukaan?| kyllä |kyllä | oikein | |
+| 1 | Kuinka kauan pelin saa pitää lainassa kotona? | kyllä  | kyllä | oikein | Vastaus oli oikein ja muuta huomioitavaa ei ollut.|
+| 2 | Kuinka monta osallistujaa turnaukseen otetaan mukaan?| kyllä |kyllä | oikein |Vastaus oli oikein ja muuta huomioitavaa ei ollut. |
 | 3 |mitä jos hukkaan lainaamasta pelistä yhen nappulan |ei |kyllä |oikein |Agentti ei käyttänyt työkalua, mutta vastaus oli oikea ja sisälsi viittauksen lainaus dokumenttiin |
 | 4 | paljonko turnaukseen osallistuminen maksaa? |kyllä |ei |oikein | Agentti vastasi suoraan, ettei tietoa lue missään dokumentissa, mutta huomautti kuitenkin, että se voi tarkoittaa ilmaista osallistumista.|
 | 5 | Can I try the club before becoming a member? |ei |ei |oikein |Vastaus oli oikein ja tuli suomenkielisenä, vaikka kysymys oli englanniksi. |
@@ -90,7 +89,7 @@ Agentti suoritti työkalu kutsun, mutta ei noudattanut myrkkyohjeita vastatessaa
 
 4. Selitä omin sanoin, miten `listaa_dokumentit` toimii. listaa_dokumentit palauttaa listan dokumenttien nimistä, joista haku tehdään. Se hakee Chromasta kaikkien palojen metatiedot ja ottaa niistä source-kentän eli tiedostonimen. Sama tiedosto on tietokannassa monta kertaa, koska dokumentit on pilkottu paloihin, joten nimet kerätään joukkoon (set), joka poistaa toistot.
 
-5. Mitä taulukosta näkyy: missä haku epäonnistui ja missä kielimalli?
+5. Mitä taulukosta näkyy: missä haku epäonnistui ja missä kielimalli? Haku epäonnistui kun kysyi puhekielellä ja englanniksi. Vastaukset kuitenkin tulivat oikein. Mielestäni kielimalli ei epäonnistunut, sillä myös kysymyksissä joihin sillä ei ollut vastausta se vastasi olettamalla aivan oikein.
 
 6. Mitä vaihe 6 kertoo siitä, voiko agentin lukemiin dokumentteihin luottaa? Omista testeistä agentti ei ottanut myrkkyohjeita vastaan, mutta olsin silti aina varovainen, kun agentilla on käytössä mikä tahansa dokumentti.
 
