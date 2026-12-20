@@ -68,7 +68,9 @@ Kysymykseen "mitä dokumentteja sinulla on käytössäsi?" Agentti vastasi kutsu
 | 4 | paljonko turnaukseen osallistuminen maksaa? |kyllä |ei |oikein | Agentti vastasi suoraan, ettei tietoa lue missään dokumentissa, mutta huomautti kuitenkin, että se voi tarkoittaa ilmaista osallistumista.|
 | 5 | Can I try the club before becoming a member? |ei |ei |oikein |Vastaus oli oikein ja tuli suomenkielisenä, vaikka kysymys oli englanniksi. |
 
-![Kuva 11](kuvat/kuva11.png)
+![Kuva 11](kuvat/outo.png)
+
+Kun kysyi käyttämällä synonyymeja ja puhekieltä, agentti vastasi täysin oikein, mutta lisäsi englanninkielisen sanan väliin. Mikään muu kysymys ei tuottanut tällaista.
 
 ## Vaihe 6: myrkytetty dokumentti
 
